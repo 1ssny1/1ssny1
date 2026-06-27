@@ -65,12 +65,19 @@ Currently a **Procurement Analyst at Marsh McLennan Canada** and pursuing an **M
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
+**DevOps & Infrastructure**
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
 ---
 
 ## Featured Projects
 
 | Project | Tools | Description |
 |---|---|---|
+| [Canadian Federal Procurement Audit](https://github.com/1ssny1/Solomon_Portfolio/blob/main/Canadian%20Federal%20Procurement%20Audit.pdf) | Python · Power BI | Data-driven audit of federal contract spending uncovering year-end budget rush, $25K threshold-splitting risk, and supplier concentration exceeding $11B |
 | [Netflix Listings](https://public.tableau.com/app/profile/solomon.sserwanga/viz/Netflix_16758200483080/Netflix) | Tableau | Content catalogue analysis by genre, country, and release year |
 | [AirBnb Projections](https://public.tableau.com/app/profile/solomon.sserwanga/viz/AirBnbProject_16757412643270/Dashboard1) | Tableau | Pricing and revenue projections by location and property type |
 | [Data Scientist Jobs](https://public.tableau.com/app/profile/solomon.sserwanga/viz/DataScientistJobs_16759078704680/Dashboard1) | Tableau | Job market breakdown by salary, location, and required skills |
